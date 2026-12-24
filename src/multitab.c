@@ -1137,7 +1137,10 @@ static void page_added_callback(GtkNotebook *notebook, GtkWidget *child,
         return;
     if (tab->parent == win)
     {
-        /* Dragged in from same window so do nothing */
+        /* Dragged out of the tab bar and dropped back into the same window.
+         * GtkNotebook removes and re-adds the page without emitting
+         * "page-reordered", so win->tabs has to be updated here */
+        multi_tab_move_to_position(tab, page_num, FALSE);
         return;
     }
     vert_tabs = win->tab_pos == GTK_POS_LEFT || win->tab_pos == GTK_POS_RIGHT;
