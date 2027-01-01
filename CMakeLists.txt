@@ -40,8 +40,8 @@ set(APPINFO_VERSION "${ROXTERM_VERSION} ${ROXTERM_DATE}")
 configure_file(${PROJECT_SOURCE_DIR}/AppInfo.xml.in
     ${PROJECT_SOURCE_DIR}/AppInfo.xml)
 # metainfo should really be processed by i18n
-configure_file(${PROJECT_SOURCE_DIR}/roxterm.metainfo.xml.in
-    ${PROJECT_BINARY_DIR}/roxterm.metainfo.xml)
+configure_file(${PROJECT_SOURCE_DIR}/io.github.realh.roxterm.metainfo.xml.in
+    ${PROJECT_BINARY_DIR}/io.github.realh.roxterm.metainfo.xml)
 
 add_subdirectory(src)
 add_subdirectory(man)
@@ -58,7 +58,7 @@ install(DIRECTORY docs/
 install(FILES roxterm.desktop
     DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 
-install(FILES ${CMAKE_CURRENT_BINARY_DIR}/roxterm.metainfo.xml
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/io.github.realh.roxterm.metainfo.xml
     DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
 
 
@@ -89,7 +89,7 @@ add_custom_command(OUTPUT "${TARBALL_NAME}"
     po
     README
     README.md
-    roxterm.metainfo.xml.in
+    io.github.realh.roxterm.metainfo.xml.in
     roxterm.desktop
     roxterm.lsm.in
     roxterm.xml
