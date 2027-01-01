@@ -19,8 +19,8 @@ Vcs-Browser: https://github.com/realh/roxterm
 Package: roxterm-data
 Architecture: all
 Depends: ${misc:Depends}
-Replaces: roxterm-common
-Breaks: roxterm-common (<< 3.0.0)
+Replaces: roxterm-common (<< 3.0.0), roxterm (<< 3.18.4~)
+Breaks: roxterm-common (<< 3.0.0), roxterm (<< 3.18.4~)
 Recommends: dbus-x11, openssh-client, roxterm
 Description: Multi-tabbed GTK+/VTE terminal emulator - data files
  ROXTerm is a terminal emulator based on the VTE library. It was originally
@@ -35,11 +35,20 @@ Depends:
  roxterm-data (= ${source:Version}),
  ${misc:Depends},
  ${shlibs:Depends}
+Provides: roxterm-gtk3, x-terminal-emulator
 Replaces: roxterm-gtk3 (<< 3.0.0), roxterm-gtk2 (<< 3.0.0)
 Breaks: roxterm-gtk3 (<< 3.0.0), roxterm-gtk2 (<< 3.0.0)
-Provides: x-terminal-emulator
 Description: Multi-tabbed GTK+/VTE terminal emulator - binaries
  ROXTerm is a terminal emulator based on the VTE library. It was originally
  intended to be a lightweight alternative to gnome-terminal, but its role has
  shifted to providing a richer range of features for power users. This package
  contains the compiled programs for ROXTerm.
+
+Package: roxterm-gtk3
+Section: oldlibs
+Priority: optional
+Architecture: all
+Depends: roxterm (>= ${source:Version}), ${misc:Depends}
+Description: transitional package
+ This is a transitional package. It can safely be removed.
+
