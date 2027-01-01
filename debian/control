@@ -36,8 +36,8 @@ Depends:
  ${misc:Depends},
  ${shlibs:Depends}
 Provides: roxterm-gtk3, x-terminal-emulator
-Replaces: roxterm-gtk3 (<< 3.0.0), roxterm-gtk2 (<< 3.0.0)
-Breaks: roxterm-gtk3 (<< 3.0.0), roxterm-gtk2 (<< 3.0.0)
+Replaces: roxterm-gtk3 (<< 3.0.0), roxterm-gtk2 (<< 3.0.0), roxterm-data (<< 3.18.4~)
+Breaks: roxterm-gtk3 (<< 3.0.0), roxterm-gtk2 (<< 3.0.0), roxterm-data (<< 3.18.4~)
 Description: Multi-tabbed GTK+/VTE terminal emulator - binaries
  ROXTerm is a terminal emulator based on the VTE library. It was originally
  intended to be a lightweight alternative to gnome-terminal, but its role has
