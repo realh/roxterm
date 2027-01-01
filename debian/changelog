@@ -1,3 +1,15 @@
+roxterm (3.18.4-1) UNRELEASED; urgency=medium
+
+  * New upstream version:
+    + Fix tab reordering when a tab is dragged away from its tab bar then
+      dropped back in the same window (github issue 287).
+    + Qualify metainfo.xml filename with reverse domain.
+  * Fix some debian packaging issues:
+    + Move mo files from roxterm to roxterm-data.
+    + Move man pages from roxterm-data to roxterm.
+
+ -- Tony Houghton <h@realh.co.uk>  Fri, 01 Jan 2027 22:32:15 +0000
+
 roxterm (3.18.3-1) UNRELEASED; urgency=medium
 
   * New upstream version:
